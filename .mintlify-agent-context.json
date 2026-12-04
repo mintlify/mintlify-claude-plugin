@@ -2,6 +2,6 @@
   "schemaVersion": 1,
   "sourceRepository": "mintlify/docs",
   "sourcePath": "agent-context",
-  "sourceCommit": "3ed446cdcfef28f45abcb60afc381ecd4bdd9ff1",
+  "sourceCommit": "8784792b65e1b1babbf086a02d8679cfd3b79168",
   "target": "claude"
 }
